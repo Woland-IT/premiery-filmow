@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Premiery filmów w Polsce</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 1.25rem 1rem 3rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; line-height: 1.45; color: #111; background: #fff; }
+    main { max-width: 52rem; margin: 0 auto; }
+    h1 { margin: 0 0 0.35rem; font-size: 1.6rem; font-weight: 600; }
+    .meta { margin: 0 0 1.1rem; color: #444; }
+    .tablist { display: flex; flex-wrap: wrap; gap: 0.15rem 0; border-bottom: 1px solid #ddd; margin: 0 0 0.75rem; }
+    .tablist button { cursor: pointer; padding: 0.45rem 0.7rem 0.5rem; color: #444; background: transparent; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; font: inherit; }
+    .tablist button[aria-selected="true"] { color: #111; border-bottom-color: #111; font-weight: 600; }
+    .n { color: #666; font-weight: 400; }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 0.85rem; }
+    .filters button { cursor: pointer; font: inherit; font-size: 0.92rem; padding: 0.25rem 0.65rem; border: 1px solid #bbb; border-radius: 999px; background: #fff; color: #333; }
+    .filters button[aria-pressed="true"] { background: #111; border-color: #111; color: #fff; }
+    .filters button[aria-pressed="true"] .n { color: #ddd; }
+    .filters button:disabled { opacity: 0.45; cursor: default; }
+    h2 { margin: 1.75rem 0 0.6rem; font-size: 1.15rem; font-weight: 600; }
+    .note, .city-meta { margin: 0 0 0.75rem; color: #444; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem 0.55rem 0; border-bottom: 1px solid #ddd; }
+    th { font-weight: 600; border-bottom: 1px solid #111; }
+    td.date { white-space: nowrap; }
+    td.title { font-weight: 600; }
+    .orig { display: block; font-weight: 400; color: #555; font-size: 0.92rem; }
+    .sub { display: block; font-weight: 400; color: #555; font-size: 0.9rem; margin-top: 0.1rem; }
+    a { color: #0645ad; }
+    a:visited { color: #5a2d7a; }
+    footer { margin-top: 2.5rem; color: #444; font-size: 0.9rem; }
+    footer p { margin: 0.4rem 0 0; }
+    @media (max-width: 640px) {
+      thead { display: none; }
+      table, tbody, tr, td { display: block; width: 100%; }
+      tr { padding: 0.85rem 0; border-bottom: 1px solid #ddd; }
+      td { padding: 0.1rem 0; border: 0; }
+      td.title { margin-top: 0.15rem; }
+      td.date { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Premiery filmów w Polsce</h1>
+    <p class="meta" id="meta">Wczytuję listę premier…</p>
+    <div id="app"></div>
+    <footer>
+      <p>Daty polskich premier kinowych i zapowiedzi w serwisach streamingowych pochodzą z publicznych stron <a href="https://www.filmweb.pl/premiere">Filmwebu</a>. Lista odświeża się automatycznie co 3 dni.</p>
+      <p>Dystrybutorzy potrafią przesunąć premierę — przed wyjściem do kina albo włączeniem serialu sprawdź datę jeszcze raz na Filmwebie albo u platformy.</p>
+    </footer>
+  </main>
+  <script>
+    const MONTH_PL = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+    const MONTH_NOM = ["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Październik","Listopad","Grudzień"];
+    const MONTH_IN = ["styczniu","lutym","marcu","kwietniu","maju","czerwcu","lipcu","sierpniu","wrześniu","październiku","listopadzie","grudniu"];
+    const DAY_PL = ["nd","pn","wt","śr","czw","pt","sb"];
+    let DATA = null;
+    const state = { channel: "kino", genre: "all", provider: "all", type: "all" };
+
+    function esc(v) {
+      return String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+    function plural(n, one, few, many) {
+      if (n === 1) return "1 " + one;
+      const m10 = n % 10, m100 = n % 100;
+      return n + " " + (m10 >= 2 && m10 <= 4 && !(m100 >= 12 && m100 <= 14) ? few : many);
+    }
+    function fmtDate(iso, precision) {
+      if (!iso) return "";
+      const [y, m, d] = iso.split("-").map(Number);
+      if (precision === "month") return "w " + MONTH_IN[m - 1] + " " + y;
+      return DAY_PL[new Date(y, m - 1, d).getDay()] + ", " + d + " " + MONTH_PL[m - 1] + " " + y;
+    }
+    function fmtShort(iso) {
+      if (!iso) return "";
+      const [y, m, d] = iso.split("-").map(Number);
+      return d + " " + MONTH_PL[m - 1] + " " + y;
+    }
+    function eventsOf(channel) {
+      return (DATA.events || []).filter((e) => e.channel === channel);
+    }
+    function visibleEvents() {
+      return eventsOf(state.channel).filter((e) => {
+        if (state.channel === "kino" && state.genre !== "all") {
+          return (e.genres || []).indexOf(state.genre) !== -1;
+        }
+        if (state.channel === "vod") {
+          if (state.provider !== "all" && e.provider !== state.provider) return false;
+          if (state.type !== "all" && e.type !== state.type) return false;
+        }
+        return true;
+      });
+    }
+
+    function titleCell(e) {
+      let html = esc(e.title);
+      if (e.original_title && e.original_title !== e.title) {
+        html += "<span class=\"orig\">" + esc(e.original_title) + "</span>";
+      }
+      const bits = [];
+      if (e.year) bits.push(String(e.year));
+      if (e.director) bits.push(e.director);
+      if (bits.length) html += "<span class=\"sub\">" + esc(bits.join(" · ")) + "</span>";
+      return html;
+    }
+
+    function renderPanel() {
+      const all = eventsOf(state.channel);
+      const events = visibleEvents();
+      let html = "";
+
+      if (state.channel === "kino") {
+        const genres = DATA.genres || [];
+        if (genres.length) {
+          html += "<div class=\"filters\" role=\"group\" aria-label=\"Gatunek\">";
+          const opts = [{ id: "all", name: "Wszystkie" }].concat(genres.map((g) => ({ id: g.name, name: g.name })));
+          for (const t of opts) {
+            const n = t.id === "all" ? all.length : all.filter((e) => (e.genres || []).indexOf(t.id) !== -1).length;
+            html += "<button type=\"button\" data-kind=\"genre\" data-value=\"" + esc(t.id) + "\" aria-pressed=\"" + (state.genre === t.id) + "\"" + (n ? "" : " disabled") + ">" +
+              esc(t.name) + " <span class=\"n\">" + n + "</span></button>";
+          }
+          html += "</div>";
+        }
+      } else {
+        html += "<div class=\"filters\" role=\"group\" aria-label=\"Rodzaj\">";
+        for (const t of [{ id: "all", name: "Wszystkie" }].concat(DATA.types || [])) {
+          const n = t.id === "all" ? all.length : all.filter((e) => e.type === t.id).length;
+          html += "<button type=\"button\" data-kind=\"type\" data-value=\"" + t.id + "\" aria-pressed=\"" + (state.type === t.id) + "\"" + (n ? "" : " disabled") + ">" +
+            esc(t.name) + " <span class=\"n\">" + n + "</span></button>";
+        }
+        html += "</div>";
+        const providers = DATA.providers || [];
+        if (providers.length) {
+          html += "<div class=\"filters\" role=\"group\" aria-label=\"Platforma\">";
+          const opts = [{ id: "all", name: "Wszystkie platformy" }].concat(providers);
+          for (const t of opts) {
+            const n = t.id === "all" ? all.length : all.filter((e) => e.provider === t.id).length;
+            html += "<button type=\"button\" data-kind=\"provider\" data-value=\"" + esc(t.id) + "\" aria-pressed=\"" + (state.provider === t.id) + "\"" + (n ? "" : " disabled") + ">" +
+              esc(t.name) + " <span class=\"n\">" + n + "</span></button>";
+          }
+          html += "</div>";
+        }
+      }
+
+      if (DATA.stale && DATA.stale[state.channel]) {
+        html += "<p class=\"note\">Część danych pochodzi z poprzedniej aktualizacji — tym razem nie udało się pobrać wszystkich źródeł.</p>";
+      }
+      if (!events.length) {
+        html += "<p>Brak zapowiedzi w wybranym okresie.</p>";
+      } else {
+        let key = null, rows = [];
+        const flush = () => {
+          if (!rows.length) return;
+          const [y, m] = key.split("-").map(Number);
+          const head = state.channel === "kino"
+            ? "<th>Data</th><th>Tytuł</th><th>Gatunek</th><th>Link</th>"
+            : "<th>Data</th><th>Tytuł</th><th>Platforma</th><th>Link</th>";
+          html += "<h2>" + MONTH_NOM[m - 1] + " " + y + "</h2><table><thead><tr>" + head + "</tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+          rows = [];
+        };
+        for (const e of events) {
+          const k = (e.date || "").slice(0, 7);
+          if (k !== key) { flush(); key = k; }
+          const mid = state.channel === "kino"
+            ? esc((e.genres || []).join(", "))
+            : esc(e.provider_name || "") + (e.type === "serial" ? "<span class=\"sub\">serial</span>" : "");
+          rows.push(
+            "<tr><td class=\"date\">" + esc(fmtDate(e.date, e.date_precision)) + "</td>" +
+            "<td class=\"title\">" + titleCell(e) + "</td>" +
+            "<td>" + mid + "</td>" +
+            "<td>" + (e.url ? "<a href=\"" + esc(e.url) + "\" target=\"_blank\" rel=\"noopener\">Filmweb</a>" : "") + "</td></tr>"
+          );
+        }
+        flush();
+      }
+
+      const panel = document.getElementById("panel");
+      panel.innerHTML = html;
+      panel.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => {
+        const kind = b.dataset.kind, value = b.dataset.value;
+        if (kind === "genre") state.genre = value;
+        if (kind === "provider") state.provider = value;
+        if (kind === "type") state.type = value;
+        renderPanel();
+      }));
+    }
+
+    function activate(channel) {
+      state.channel = channel;
+      if (channel === "kino") { state.provider = "all"; state.type = "all"; }
+      else state.genre = "all";
+      document.querySelectorAll(".tablist button").forEach((b) => {
+        b.setAttribute("aria-selected", b.dataset.channel === channel ? "true" : "false");
+      });
+      if (history.replaceState) history.replaceState(null, "", "#" + channel);
+      renderPanel();
+    }
+
+    function render(data) {
+      DATA = data;
+      const upd = (data.updated_at || "").slice(0, 10);
+      const kino = data.count_kino != null ? data.count_kino : eventsOf("kino").length;
+      const vod = data.count_vod != null ? data.count_vod : eventsOf("vod").length;
+      document.getElementById("meta").textContent =
+        "Ostatnia aktualizacja: " + (upd ? fmtShort(upd) : "nieznana") +
+        " · " + plural(kino, "film kinowy", "filmy kinowe", "filmów kinowych") +
+        " · " + plural(vod, "pozycja VOD", "pozycje VOD", "pozycji VOD") +
+        " · " + fmtShort(data.date_from) + " – " + fmtShort(data.date_to);
+
+      let tabs = "<div class=\"tablist\" role=\"tablist\">";
+      for (const c of (data.channels || [{ id: "kino", name: "Kino" }, { id: "vod", name: "Streaming" }])) {
+        const n = eventsOf(c.id).length;
+        tabs += "<button type=\"button\" role=\"tab\" data-channel=\"" + c.id + "\">" + esc(c.name) + " <span class=\"n\">" + n + "</span></button>";
+      }
+      tabs += "</div><section id=\"panel\" role=\"tabpanel\"></section>";
+      const app = document.getElementById("app");
+      app.innerHTML = tabs;
+      app.querySelectorAll(".tablist button").forEach((b) => b.addEventListener("click", () => activate(b.dataset.channel)));
+      const want = (location.hash || "").slice(1);
+      activate(want === "vod" ? "vod" : "kino");
+    }
+
+    fetch("data/premieres.json", { cache: "no-store" })
+      .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(render)
+      .catch((err) => {
+        document.getElementById("meta").textContent = "Nie udało się wczytać listy premier.";
+        document.getElementById("app").innerHTML = "<p>Spróbuj odświeżyć stronę. (" + esc(err.message) + ")</p>";
+      });
+  </script>
+</body>
+</html>
