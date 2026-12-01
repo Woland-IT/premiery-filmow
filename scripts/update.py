@@ -646,6 +646,16 @@ def main() -> int:
         "stale": {"kino": cinema_stale, "vod": vod_stale},
         "events": events,
     }
+    previous_wo_time = {k: v for k, v in previous.items() if k != "updated_at"}
+    payload_wo_time = {k: v for k, v in payload.items() if k != "updated_at"}
+    if previous_wo_time == payload_wo_time:
+        print(
+            f"Brak zmian w danych ({len(cinema)} kinowych, {len(vod)} VOD). "
+            "Nie nadpisuję plików.",
+            flush=True,
+        )
+        return 0
+
     write_json(payload)
     write_csv(events)
 
