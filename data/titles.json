@@ -16,11 +16,11 @@
     "fetched": true
   },
   "10114754": {
-    "title": "Gipeuteu",
+    "title": "Dar",
     "original_title": "",
     "year": 2026,
     "type": "serial",
-    "url": "https://www.filmweb.pl/serial/Gipeuteu-2026-10114754",
+    "url": "https://www.filmweb.pl/serial/Dar-2026-10114754",
     "fetched": true
   },
   "10102249": {
@@ -48,11 +48,11 @@
     "fetched": true
   },
   "10086189": {
-    "title": "Unspeakable: The Murder of JonBenét Ramsey",
+    "title": "Morderstwo JonBenét Ramsey",
     "original_title": "",
     "year": 2026,
     "type": "serial",
-    "url": "https://www.filmweb.pl/serial/Unspeakable%3A+The+Murder+of+JonBen%C3%A9t+Ramsey-2026-10086189",
+    "url": "https://www.filmweb.pl/serial/Morderstwo+JonBen%C3%A9t+Ramsey-2026-10086189",
     "fetched": true
   },
   "10091864": {
@@ -1466,6 +1466,70 @@
     "type": "serial",
     "url": "https://www.filmweb.pl/serial/Gon-2026-10125618",
     "original_title": "",
+    "fetched": true
+  },
+  "7697": {
+    "title": "Mężowie i żona",
+    "original_title": "Multiplicity",
+    "year": 1996,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/M%C4%99%C5%BCowie+i+%C5%BCona-1996-7697",
+    "fetched": true
+  },
+  "10140655": {
+    "title": "Chor Nikal Ke Bhaga 2",
+    "original_title": "",
+    "year": 2026,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Chor+Nikal+Ke+Bhaga+2-2026-10140655",
+    "fetched": true
+  },
+  "10140438": {
+    "title": "Marsz jaguarów",
+    "original_title": "Marcha das Onças",
+    "year": 2026,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Marsz+jaguar%C3%B3w-2026-10140438",
+    "fetched": true
+  },
+  "857170": {
+    "title": "Sonic 2: Szybki jak błyskawica",
+    "original_title": "Sonic the Hedgehog 2",
+    "year": 2022,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Sonic+2%3A+Szybki+jak+b%C5%82yskawica-2022-857170",
+    "fetched": true
+  },
+  "10001701": {
+    "title": "Powrót",
+    "original_title": "",
+    "year": 2022,
+    "type": "serial",
+    "url": "https://www.filmweb.pl/serial/Powr%C3%B3t-2022-10001701",
+    "fetched": true
+  },
+  "10021548": {
+    "title": "Złudzenie",
+    "original_title": "Hyeonhok",
+    "year": 2027,
+    "type": "serial",
+    "url": "https://www.filmweb.pl/serial/Z%C5%82udzenie-2027-10021548",
+    "fetched": true
+  },
+  "10046144": {
+    "title": "Criminal",
+    "original_title": "",
+    "year": 2027,
+    "type": "serial",
+    "url": "https://www.filmweb.pl/serial/Criminal-2027-10046144",
+    "fetched": true
+  },
+  "10066479": {
+    "title": "Voltron",
+    "original_title": "",
+    "year": 2027,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Voltron-2027-10066479",
     "fetched": true
   }
 }

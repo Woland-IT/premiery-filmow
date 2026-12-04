@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T13:21:38+01:00",
-  "date_from": "2026-12-01",
+  "updated_at": "2026-12-04T07:10:54+01:00",
+  "date_from": "2026-12-04",
   "date_to": "2027-05-31",
-  "count": 196,
-  "count_kino": 99,
-  "count_vod": 97,
+  "count": 189,
+  "count_kino": 104,
+  "count_vod": 85,
   "channels": [
     {
       "id": "kino",
@@ -31,10 +31,6 @@
     {
       "id": "amazon",
       "name": "Amazon Prime Video"
-    },
-    {
-      "id": "skyshowtime",
-      "name": "SkyShowtime"
     },
     {
       "id": "apple_tv",
@@ -81,16 +77,16 @@
       "name": "Familijny"
     },
     {
+      "id": "horror",
+      "name": "Horror"
+    },
+    {
       "id": "fantasy",
       "name": "Fantasy"
     },
     {
       "id": "biograficzny",
       "name": "Biograficzny"
-    },
-    {
-      "id": "horror",
-      "name": "Horror"
     },
     {
       "id": "komedia-rom",
@@ -101,24 +97,8 @@
       "name": "Sci-Fi"
     },
     {
-      "id": "melodramat",
-      "name": "Melodramat"
-    },
-    {
-      "id": "muzyczny",
-      "name": "Muzyczny"
-    },
-    {
       "id": "psychologiczny",
       "name": "Psychologiczny"
-    },
-    {
-      "id": "wi-teczny",
-      "name": "Świąteczny"
-    },
-    {
-      "id": "akcja",
-      "name": "Akcja"
     },
     {
       "id": "biblijny",
@@ -127,6 +107,22 @@
     {
       "id": "dla-dzieci",
       "name": "Dla dzieci"
+    },
+    {
+      "id": "melodramat",
+      "name": "Melodramat"
+    },
+    {
+      "id": "muzyczny",
+      "name": "Muzyczny"
+    },
+    {
+      "id": "wi-teczny",
+      "name": "Świąteczny"
+    },
+    {
+      "id": "akcja",
+      "name": "Akcja"
     },
     {
       "id": "dokumentalny",
@@ -199,234 +195,6 @@
   },
   "events": [
     {
-      "id": "vod-amazon-10101028-2026-12-02",
-      "channel": "vod",
-      "date": "2026-12-02",
-      "date_precision": "day",
-      "title": "Facet z workiem",
-      "original_title": "The Man with the Bag",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/Facet+z+workiem-2026-10101028",
-      "film_id": "10101028",
-      "type": "film",
-      "provider": "amazon",
-      "provider_name": "Amazon Prime Video",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10139455-2026-12-02",
-      "channel": "vod",
-      "date": "2026-12-02",
-      "date_precision": "day",
-      "title": "Marcos: Inny świat jest możliwy",
-      "original_title": "Marcos: Otro mundo es posible",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/Marcos%3A+Inny+%C5%9Bwiat+jest+mo%C5%BCliwy-2026-10139455",
-      "film_id": "10139455",
-      "type": "film",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10117425-2026-12-02",
-      "channel": "vod",
-      "date": "2026-12-02",
-      "date_precision": "day",
-      "title": "Miłość na święta",
-      "original_title": "In a Holidaze",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/Mi%C5%82o%C5%9B%C4%87+na+%C5%9Bwi%C4%99ta-2026-10117425",
-      "film_id": "10117425",
-      "type": "film",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-skyshowtime-10122229-2026-12-02",
-      "channel": "vod",
-      "date": "2026-12-02",
-      "date_precision": "day",
-      "title": "Genialna M.",
-      "original_title": "",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Genialna+M.-2026-10122229",
-      "film_id": "10122229",
-      "type": "serial",
-      "provider": "skyshowtime",
-      "provider_name": "SkyShowtime",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10139280-2026-12-02",
-      "channel": "vod",
-      "date": "2026-12-02",
-      "date_precision": "day",
-      "title": "II wojna światowa: Za linią wroga",
-      "original_title": "World War II: Behind Enemy Lines",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/II+wojna+%C5%9Bwiatowa%3A+Za+lini%C4%85+wroga-2026-10139280",
-      "film_id": "10139280",
-      "type": "serial",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-apple_tv-10037961-2026-12-02",
-      "channel": "vod",
-      "date": "2026-12-02",
-      "date_precision": "day",
-      "title": "Małpi biznes",
-      "original_title": "Bad Monkey",
-      "year": 2024,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Ma%C5%82pi+biznes-2024-10037961",
-      "film_id": "10037961",
-      "type": "serial",
-      "provider": "apple_tv",
-      "provider_name": "Apple TV",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10138904-2026-12-02",
-      "channel": "vod",
-      "date": "2026-12-02",
-      "date_precision": "day",
-      "title": "Szef roku",
-      "original_title": "Il capo perfetto",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Szef+roku-2026-10138904",
-      "film_id": "10138904",
-      "type": "serial",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10139570-2026-12-03",
-      "channel": "vod",
-      "date": "2026-12-03",
-      "date_precision": "day",
-      "title": "Jão: Opowieści z nicości",
-      "original_title": "Jão: Memórias Póstumas",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/J%C3%A3o%3A+Opowie%C5%9Bci+z+nico%C5%9Bci-2026-10139570",
-      "film_id": "10139570",
-      "type": "film",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10138944-2026-12-03",
-      "channel": "vod",
-      "date": "2026-12-03",
-      "date_precision": "day",
-      "title": "Moja szalona feministka",
-      "original_title": "Boku no Kurutta Femi Kanojo",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/Moja+szalona+feministka-2026-10138944",
-      "film_id": "10138944",
-      "type": "film",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10137875-2026-12-03",
-      "channel": "vod",
-      "date": "2026-12-03",
-      "date_precision": "day",
-      "title": "Tajemnice",
-      "original_title": "Secrets",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/Tajemnice-2026-10137875",
-      "film_id": "10137875",
-      "type": "film",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10133896-2026-12-03",
-      "channel": "vod",
-      "date": "2026-12-03",
-      "date_precision": "day",
-      "title": "Cesarzowa płomieni",
-      "original_title": "Phloeng Phra Nang",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Cesarzowa+p%C5%82omieni-2026-10133896",
-      "film_id": "10133896",
-      "type": "serial",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10078749-2026-12-03",
-      "channel": "vod",
-      "date": "2026-12-03",
-      "date_precision": "day",
-      "title": "Duma i uprzedzenie",
-      "original_title": "Pride and Prejudice",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Duma+i+uprzedzenie-2026-10078749",
-      "film_id": "10078749",
-      "type": "serial",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
       "id": "kino-10053410",
       "channel": "kino",
       "date": "2026-12-04",
@@ -435,10 +203,10 @@
       "original_title": "Astérix et le Royaume de Nubie",
       "year": 2026,
       "genres": [
-        "Komedia",
         "Animacja",
-        "Familijny",
-        "Przygodowy"
+        "Przygodowy",
+        "Komedia",
+        "Familijny"
       ],
       "countries": [
         "Francja"
@@ -461,8 +229,8 @@
       "original_title": "Behemoth!",
       "year": 2026,
       "genres": [
-        "Dramat",
-        "Muzyczny"
+        "Muzyczny",
+        "Dramat"
       ],
       "countries": [
         "USA"
@@ -525,25 +293,6 @@
       "source": "filmweb-premiere"
     },
     {
-      "id": "vod-disney-10136083-2026-12-04",
-      "channel": "vod",
-      "date": "2026-12-04",
-      "date_precision": "day",
-      "title": "Dziennik cwaniaczka: No to lecimy",
-      "original_title": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/Dziennik+cwaniaczka%3A+No+to+lecimy-2026-10136083",
-      "film_id": "10136083",
-      "type": "film",
-      "provider": "disney",
-      "provider_name": "Disney+",
-      "source": "filmweb-vod"
-    },
-    {
       "id": "kino-10088876",
       "channel": "kino",
       "date": "2026-12-04",
@@ -569,63 +318,6 @@
       "source": "filmweb-premiere"
     },
     {
-      "id": "vod-netflix-10139572-2026-12-04",
-      "channel": "vod",
-      "date": "2026-12-04",
-      "date_precision": "day",
-      "title": "Kto zabił wdowę po bankierze?",
-      "original_title": "¿Quién mató a la viuda del banquero?",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/Kto+zabi%C5%82+wdow%C4%99+po+bankierze%3F-2026-10139572",
-      "film_id": "10139572",
-      "type": "film",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10138694-2026-12-04",
-      "channel": "vod",
-      "date": "2026-12-04",
-      "date_precision": "day",
-      "title": "Love Is Blind: RPA",
-      "original_title": "Love Is Blind: South Africa",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/Love+Is+Blind%3A+RPA-2026-10138694",
-      "film_id": "10138694",
-      "type": "film",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10102393-2026-12-04",
-      "channel": "vod",
-      "date": "2026-12-04",
-      "date_precision": "day",
-      "title": "Marszandka",
-      "original_title": "",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/Marszandka-2026-10102393",
-      "film_id": "10102393",
-      "type": "film",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
       "id": "kino-10118901",
       "channel": "kino",
       "date": "2026-12-04",
@@ -634,8 +326,8 @@
       "original_title": "Mein Freund Barry",
       "year": 2026,
       "genres": [
-        "Przygodowy",
-        "Familijny"
+        "Familijny",
+        "Przygodowy"
       ],
       "countries": [
         "Niemcy",
@@ -781,8 +473,8 @@
       "original_title": "Laponia",
       "year": 2026,
       "genres": [
-        "Dramat",
-        "Komedia"
+        "Komedia",
+        "Dramat"
       ],
       "countries": [
         "Hiszpania"
@@ -795,82 +487,6 @@
       "provider": null,
       "provider_name": null,
       "source": "filmweb-premiere"
-    },
-    {
-      "id": "vod-netflix-10133751-2026-12-04",
-      "channel": "vod",
-      "date": "2026-12-04",
-      "date_precision": "day",
-      "title": "XIV poprawka",
-      "original_title": "14th",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/film/XIV+poprawka-2026-10133751",
-      "film_id": "10133751",
-      "type": "film",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-amazon-870422-2026-12-04",
-      "channel": "vod",
-      "date": "2026-12-04",
-      "date_precision": "day",
-      "title": "Diabelska godzina",
-      "original_title": "The Devil's Hour",
-      "year": 2022,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Diabelska+godzina-2022-870422",
-      "film_id": "870422",
-      "type": "serial",
-      "provider": "amazon",
-      "provider_name": "Amazon Prime Video",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10138693-2026-12-04",
-      "channel": "vod",
-      "date": "2026-12-04",
-      "date_precision": "day",
-      "title": "Grudzień przynosił wiatr",
-      "original_title": "En diciembre llegaban las brisas",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Grudzie%C5%84+przynosi%C5%82+wiatr-2026-10138693",
-      "film_id": "10138693",
-      "type": "serial",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-netflix-10016294-2026-12-04",
-      "channel": "vod",
-      "date": "2026-12-04",
-      "date_precision": "day",
-      "title": "Pucio",
-      "original_title": "",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Pucio-2026-10016294",
-      "film_id": "10016294",
-      "type": "serial",
-      "provider": "netflix",
-      "provider_name": "Netflix",
-      "source": "filmweb-vod"
     },
     {
       "id": "vod-netflix-10063471-2026-12-05",
@@ -915,14 +531,14 @@
       "channel": "vod",
       "date": "2026-12-05",
       "date_precision": "day",
-      "title": "Gipeuteu",
+      "title": "Dar",
       "original_title": "",
       "year": 2026,
       "genres": [],
       "countries": [],
       "director": "",
       "duration": "",
-      "url": "https://www.filmweb.pl/serial/Gipeuteu-2026-10114754",
+      "url": "https://www.filmweb.pl/serial/Dar-2026-10114754",
       "film_id": "10114754",
       "type": "serial",
       "provider": "netflix",
@@ -1124,14 +740,14 @@
       "channel": "vod",
       "date": "2026-12-10",
       "date_precision": "day",
-      "title": "Unspeakable: The Murder of JonBenét Ramsey",
+      "title": "Morderstwo JonBenét Ramsey",
       "original_title": "",
       "year": 2026,
       "genres": [],
       "countries": [],
       "director": "",
       "duration": "",
-      "url": "https://www.filmweb.pl/serial/Unspeakable%3A+The+Murder+of+JonBen%C3%A9t+Ramsey-2026-10086189",
+      "url": "https://www.filmweb.pl/serial/Morderstwo+JonBen%C3%A9t+Ramsey-2026-10086189",
       "film_id": "10086189",
       "type": "serial",
       "provider": "netflix",
@@ -1147,8 +763,8 @@
       "original_title": "Árva",
       "year": 2025,
       "genres": [
-        "Biograficzny",
-        "Dramat"
+        "Dramat",
+        "Biograficzny"
       ],
       "countries": [
         "Francja",
@@ -1500,8 +1116,8 @@
       "original_title": "",
       "year": 2026,
       "genres": [
-        "Sci-Fi",
-        "Akcja"
+        "Akcja",
+        "Sci-Fi"
       ],
       "countries": [
         "USA"
@@ -1577,6 +1193,25 @@
       "source": "filmweb-vod"
     },
     {
+      "id": "vod-disney-10001701-2026-12-16",
+      "channel": "vod",
+      "date": "2026-12-16",
+      "date_precision": "day",
+      "title": "Powrót",
+      "original_title": "",
+      "year": 2022,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/serial/Powr%C3%B3t-2022-10001701",
+      "film_id": "10001701",
+      "type": "serial",
+      "provider": "disney",
+      "provider_name": "Disney+",
+      "source": "filmweb-vod"
+    },
+    {
       "id": "vod-netflix-10056882-2026-12-16",
       "channel": "vod",
       "date": "2026-12-16",
@@ -1596,6 +1231,25 @@
       "source": "filmweb-vod"
     },
     {
+      "id": "vod-netflix-10140655-2026-12-17",
+      "channel": "vod",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "original_title": "",
+      "year": 2026,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/film/Chor+Nikal+Ke+Bhaga+2-2026-10140655",
+      "film_id": "10140655",
+      "type": "film",
+      "provider": "netflix",
+      "provider_name": "Netflix",
+      "source": "filmweb-vod"
+    },
+    {
       "id": "vod-netflix-832339-2026-12-17",
       "channel": "vod",
       "date": "2026-12-17",
@@ -1609,6 +1263,25 @@
       "duration": "",
       "url": "https://www.filmweb.pl/film/Mission%3A+Impossible+-+The+Final+Reckoning-2025-832339",
       "film_id": "832339",
+      "type": "film",
+      "provider": "netflix",
+      "provider_name": "Netflix",
+      "source": "filmweb-vod"
+    },
+    {
+      "id": "vod-netflix-7697-2026-12-17",
+      "channel": "vod",
+      "date": "2026-12-17",
+      "date_precision": "day",
+      "title": "Mężowie i żona",
+      "original_title": "Multiplicity",
+      "year": 1996,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/film/M%C4%99%C5%BCowie+i+%C5%BCona-1996-7697",
+      "film_id": "7697",
       "type": "film",
       "provider": "netflix",
       "provider_name": "Netflix",
@@ -1794,6 +1467,30 @@
       "source": "filmweb-vod"
     },
     {
+      "id": "kino-1071",
+      "channel": "kino",
+      "date": "2026-12-18",
+      "date_precision": "day",
+      "title": "Śmiertelnie proste",
+      "original_title": "Blood Simple",
+      "year": 1984,
+      "genres": [
+        "Thriller",
+        "Dramat"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "director": "Joel Coen",
+      "duration": "1h 39m",
+      "url": "https://www.filmweb.pl/film/%C5%9Amiertelnie+proste-1984-1071",
+      "film_id": "1071",
+      "type": "film",
+      "provider": null,
+      "provider_name": null,
+      "source": "filmweb-premiere"
+    },
+    {
       "id": "vod-canal_plus-10125618-2026-12-18",
       "channel": "vod",
       "date": "2026-12-18",
@@ -1908,6 +1605,25 @@
       "source": "filmweb-vod"
     },
     {
+      "id": "vod-netflix-10140438-2026-12-22",
+      "channel": "vod",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "title": "Marsz jaguarów",
+      "original_title": "Marcha das Onças",
+      "year": 2026,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/film/Marsz+jaguar%C3%B3w-2026-10140438",
+      "film_id": "10140438",
+      "type": "film",
+      "provider": "netflix",
+      "provider_name": "Netflix",
+      "source": "filmweb-vod"
+    },
+    {
       "id": "vod-netflix-10081911-2026-12-23",
       "channel": "vod",
       "date": "2026-12-23",
@@ -1981,25 +1697,6 @@
       "type": "serial",
       "provider": "netflix",
       "provider_name": "Netflix",
-      "source": "filmweb-vod"
-    },
-    {
-      "id": "vod-max-10033772-2026-12-24",
-      "channel": "vod",
-      "date": "2026-12-24",
-      "date_precision": "day",
-      "title": "Harry Potter",
-      "original_title": "",
-      "year": 2026,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Harry+Potter-2026-10033772",
-      "film_id": "10033772",
-      "type": "serial",
-      "provider": "max",
-      "provider_name": "HBO Max",
       "source": "filmweb-vod"
     },
     {
@@ -2081,8 +1778,8 @@
       "original_title": "Jumanji: Open World",
       "year": 2026,
       "genres": [
-        "Fantasy",
-        "Przygodowy"
+        "Przygodowy",
+        "Fantasy"
       ],
       "countries": [
         "USA"
@@ -2105,8 +1802,8 @@
       "original_title": "Les misérables",
       "year": 2026,
       "genres": [
-        "Romans",
-        "Dramat historyczny"
+        "Dramat historyczny",
+        "Romans"
       ],
       "countries": [
         "Belgia",
@@ -2171,6 +1868,25 @@
       "source": "filmweb-premiere"
     },
     {
+      "id": "vod-max-10033772-2026-12-25",
+      "channel": "vod",
+      "date": "2026-12-25",
+      "date_precision": "day",
+      "title": "Harry Potter",
+      "original_title": "",
+      "year": 2026,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/serial/Harry+Potter-2026-10033772",
+      "film_id": "10033772",
+      "type": "serial",
+      "provider": "max",
+      "provider_name": "HBO Max",
+      "source": "filmweb-vod"
+    },
+    {
       "id": "vod-disney-10082067-2026-12-26",
       "channel": "vod",
       "date": "2026-12-26",
@@ -2206,6 +1922,25 @@
       "type": "serial",
       "provider": "amazon",
       "provider_name": "Amazon Prime Video",
+      "source": "filmweb-vod"
+    },
+    {
+      "id": "vod-netflix-857170-2026-12-31",
+      "channel": "vod",
+      "date": "2026-12-31",
+      "date_precision": "day",
+      "title": "Sonic 2: Szybki jak błyskawica",
+      "original_title": "Sonic the Hedgehog 2",
+      "year": 2022,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/film/Sonic+2%3A+Szybki+jak+b%C5%82yskawica-2022-857170",
+      "film_id": "857170",
+      "type": "film",
+      "provider": "netflix",
+      "provider_name": "Netflix",
       "source": "filmweb-vod"
     },
     {
@@ -2299,29 +2034,6 @@
       "duration": "2h 15m",
       "url": "https://www.filmweb.pl/film/Natura+mi%C5%82o%C5%9Bci-2026-10084250",
       "film_id": "10084250",
-      "type": "film",
-      "provider": null,
-      "provider_name": null,
-      "source": "filmweb-premiere"
-    },
-    {
-      "id": "kino-10076220",
-      "channel": "kino",
-      "date": "2027-01-01",
-      "date_precision": "day",
-      "title": "Pendulum",
-      "original_title": "",
-      "year": 2027,
-      "genres": [
-        "Horror"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "director": "Mark Heyman",
-      "duration": "1h 49m",
-      "url": "https://www.filmweb.pl/film/Pendulum-2027-10076220",
-      "film_id": "10076220",
       "type": "film",
       "provider": null,
       "provider_name": null,
@@ -2489,6 +2201,25 @@
       "source": "filmweb-vod"
     },
     {
+      "id": "vod-disney-10021548-2027-01-06",
+      "channel": "vod",
+      "date": "2027-01-06",
+      "date_precision": "day",
+      "title": "Złudzenie",
+      "original_title": "Hyeonhok",
+      "year": 2027,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/serial/Z%C5%82udzenie-2027-10021548",
+      "film_id": "10021548",
+      "type": "serial",
+      "provider": "disney",
+      "provider_name": "Disney+",
+      "source": "filmweb-vod"
+    },
+    {
       "id": "vod-max-10050978-2027-01-07",
       "channel": "vod",
       "date": "2027-01-07",
@@ -2545,9 +2276,9 @@
       "original_title": "",
       "year": 2000,
       "genres": [
-        "Muzyczny",
         "Dramat",
-        "Komedia"
+        "Komedia",
+        "Muzyczny"
       ],
       "countries": [
         "Francja",
@@ -2637,8 +2368,8 @@
       "original_title": "Domani interrogo",
       "year": 2026,
       "genres": [
-        "Dramat",
-        "Komedia"
+        "Komedia",
+        "Dramat"
       ],
       "countries": [
         "Włochy"
@@ -2661,8 +2392,8 @@
       "original_title": "Mochy, le chien le plus moche du monde",
       "year": 2026,
       "genres": [
-        "Przygodowy",
-        "Animacja"
+        "Animacja",
+        "Przygodowy"
       ],
       "countries": [
         "Belgia"
@@ -2685,8 +2416,8 @@
       "original_title": "Ink",
       "year": 2026,
       "genres": [
-        "Biograficzny",
-        "Dramat"
+        "Dramat",
+        "Biograficzny"
       ],
       "countries": [
         "Francja",
@@ -2741,6 +2472,25 @@
       "url": "https://www.filmweb.pl/film/Fallout+Shelter%3A+Eksperyment-2027-10137279",
       "film_id": "10137279",
       "type": "film",
+      "provider": "amazon",
+      "provider_name": "Amazon Prime Video",
+      "source": "filmweb-vod"
+    },
+    {
+      "id": "vod-amazon-10046144-2027-01-13",
+      "channel": "vod",
+      "date": "2027-01-13",
+      "date_precision": "day",
+      "title": "Criminal",
+      "original_title": "",
+      "year": 2027,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/serial/Criminal-2027-10046144",
+      "film_id": "10046144",
+      "type": "serial",
       "provider": "amazon",
       "provider_name": "Amazon Prime Video",
       "source": "filmweb-vod"
@@ -2971,6 +2721,30 @@
       "source": "filmweb-premiere"
     },
     {
+      "id": "kino-10140706",
+      "channel": "kino",
+      "date": "2027-01-15",
+      "date_precision": "day",
+      "title": "Pucio i zima",
+      "original_title": "",
+      "year": 2027,
+      "genres": [
+        "Animacja",
+        "Dla dzieci"
+      ],
+      "countries": [
+        "Polska"
+      ],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/serial/Pucio+i+zima-2027-10140706",
+      "film_id": "10140706",
+      "type": "film",
+      "provider": null,
+      "provider_name": null,
+      "source": "filmweb-premiere"
+    },
+    {
       "id": "vod-netflix-10064089-2027-01-18",
       "channel": "vod",
       "date": "2027-01-18",
@@ -3055,9 +2829,9 @@
       "original_title": "",
       "year": 2027,
       "genres": [
+        "Biograficzny",
         "Dramat",
-        "Sportowy",
-        "Biograficzny"
+        "Sportowy"
       ],
       "countries": [
         "Polska"
@@ -3105,8 +2879,8 @@
       "year": 1991,
       "genres": [
         "Thriller",
-        "Psychologiczny",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Psychologiczny"
       ],
       "countries": [
         "Japonia",
@@ -3167,6 +2941,29 @@
       "source": "filmweb-vod"
     },
     {
+      "id": "kino-10076220",
+      "channel": "kino",
+      "date": "2027-01-22",
+      "date_precision": "day",
+      "title": "Pendulum",
+      "original_title": "",
+      "year": 2027,
+      "genres": [
+        "Horror"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "director": "Mark Heyman",
+      "duration": "1h 49m",
+      "url": "https://www.filmweb.pl/film/Pendulum-2027-10076220",
+      "film_id": "10076220",
+      "type": "film",
+      "provider": null,
+      "provider_name": null,
+      "source": "filmweb-premiere"
+    },
+    {
       "id": "kino-10121238",
       "channel": "kino",
       "date": "2027-01-22",
@@ -3218,8 +3015,8 @@
       "year": 2027,
       "genres": [
         "Animacja",
-        "Komedia",
-        "Przygodowy"
+        "Przygodowy",
+        "Komedia"
       ],
       "countries": [
         "USA"
@@ -3270,8 +3067,8 @@
       "original_title": "The Rescue",
       "year": 2027,
       "genres": [
-        "Western",
-        "Dramat"
+        "Dramat",
+        "Western"
       ],
       "countries": [
         "USA"
@@ -3382,8 +3179,8 @@
       "original_title": "Artificial",
       "year": 2026,
       "genres": [
-        "Dramat",
         "Komedia",
+        "Dramat",
         "Biograficzny"
       ],
       "countries": [
@@ -3455,8 +3252,8 @@
       "original_title": "Minotaure",
       "year": 2026,
       "genres": [
-        "Kryminał",
         "Thriller",
+        "Kryminał",
         "Polityczny"
       ],
       "countries": [
@@ -3489,7 +3286,7 @@
       "countries": [
         "Polska"
       ],
-      "director": "",
+      "director": "Antonio Galdamez Munoz",
       "duration": "",
       "url": "https://www.filmweb.pl/film/Zaginione-2027-10137232",
       "film_id": "10137232",
@@ -3507,8 +3304,8 @@
       "original_title": "Remain",
       "year": 2027,
       "genres": [
-        "Dreszczowiec",
-        "Romans"
+        "Romans",
+        "Dreszczowiec"
       ],
       "countries": [
         "USA"
@@ -3803,8 +3600,8 @@
       "original_title": "Pferd am Stiel - Ein Hobby-Horsing-Abenteuer",
       "year": 2026,
       "genres": [
-        "Familijny",
-        "Przygodowy"
+        "Przygodowy",
+        "Familijny"
       ],
       "countries": [
         "Niemcy",
@@ -3828,8 +3625,8 @@
       "original_title": "",
       "year": 2026,
       "genres": [
-        "Psychologiczny",
-        "Dramat"
+        "Dramat",
+        "Psychologiczny"
       ],
       "countries": [
         "Polska"
@@ -3973,8 +3770,8 @@
       "original_title": "The Passion of the Christ",
       "year": 2004,
       "genres": [
-        "Biblijny",
-        "Dramat"
+        "Dramat",
+        "Biblijny"
       ],
       "countries": [
         "USA"
@@ -4012,25 +3809,6 @@
       "provider": null,
       "provider_name": null,
       "source": "filmweb-premiere"
-    },
-    {
-      "id": "vod-apple_tv-10066117-2027-03-01",
-      "channel": "vod",
-      "date": "2027-03-01",
-      "date_precision": "month",
-      "title": "Studio",
-      "original_title": "The Studio",
-      "year": 2025,
-      "genres": [],
-      "countries": [],
-      "director": "",
-      "duration": "",
-      "url": "https://www.filmweb.pl/serial/Studio-2025-10066117",
-      "film_id": "10066117",
-      "type": "serial",
-      "provider": "apple_tv",
-      "provider_name": "Apple TV",
-      "source": "filmweb-vod"
     },
     {
       "id": "kino-775450",
@@ -4087,8 +3865,8 @@
       "original_title": "",
       "year": 2026,
       "genres": [
-        "Dramat",
-        "Biograficzny"
+        "Biograficzny",
+        "Dramat"
       ],
       "countries": [
         "USA"
@@ -4147,6 +3925,71 @@
       "provider": null,
       "provider_name": null,
       "source": "filmweb-premiere"
+    },
+    {
+      "id": "kino-90970",
+      "channel": "kino",
+      "date": "2027-03-12",
+      "date_precision": "day",
+      "title": "Odgłosy",
+      "original_title": "Suspiria",
+      "year": 1977,
+      "genres": [
+        "Horror"
+      ],
+      "countries": [
+        "Włochy"
+      ],
+      "director": "Dario Argento",
+      "duration": "1h 38m",
+      "url": "https://www.filmweb.pl/film/Odg%C5%82osy-1977-90970",
+      "film_id": "90970",
+      "type": "film",
+      "provider": null,
+      "provider_name": null,
+      "source": "filmweb-premiere"
+    },
+    {
+      "id": "kino-10137675",
+      "channel": "kino",
+      "date": "2027-03-12",
+      "date_precision": "day",
+      "title": "The Chosen: Ukrzyżowanie",
+      "original_title": "The Chosen: Crucifixion",
+      "year": 2027,
+      "genres": [
+        "Biblijny"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "director": "Dallas Jenkins",
+      "duration": "",
+      "url": "https://www.filmweb.pl/film/The+Chosen%3A+Ukrzy%C5%BCowanie-2027-10137675",
+      "film_id": "10137675",
+      "type": "film",
+      "provider": null,
+      "provider_name": null,
+      "source": "filmweb-premiere"
+    },
+    {
+      "id": "vod-apple_tv-10066117-2027-03-17",
+      "channel": "vod",
+      "date": "2027-03-17",
+      "date_precision": "day",
+      "title": "Studio",
+      "original_title": "The Studio",
+      "year": 2025,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/serial/Studio-2025-10066117",
+      "film_id": "10066117",
+      "type": "serial",
+      "provider": "apple_tv",
+      "provider_name": "Apple TV",
+      "source": "filmweb-vod"
     },
     {
       "id": "kino-10103683",
@@ -4291,6 +4134,31 @@
       "source": "filmweb-premiere"
     },
     {
+      "id": "kino-5153",
+      "channel": "kino",
+      "date": "2027-04-16",
+      "date_precision": "day",
+      "title": "Nie oglądaj się teraz",
+      "original_title": "Don't Look Now",
+      "year": 1973,
+      "genres": [
+        "Horror",
+        "Psychologiczny"
+      ],
+      "countries": [
+        "Wielka Brytania",
+        "Włochy"
+      ],
+      "director": "Nicolas Roeg",
+      "duration": "1h 50m",
+      "url": "https://www.filmweb.pl/film/Nie+ogl%C4%85daj+si%C4%99+teraz-1973-5153",
+      "film_id": "5153",
+      "type": "film",
+      "provider": null,
+      "provider_name": null,
+      "source": "filmweb-premiere"
+    },
+    {
       "id": "vod-amazon-10096348-2027-04-28",
       "channel": "vod",
       "date": "2027-04-28",
@@ -4305,6 +4173,25 @@
       "url": "https://www.filmweb.pl/serial/Off+Campus-2026-10096348",
       "film_id": "10096348",
       "type": "serial",
+      "provider": "amazon",
+      "provider_name": "Amazon Prime Video",
+      "source": "filmweb-vod"
+    },
+    {
+      "id": "vod-amazon-10066479-2027-05-05",
+      "channel": "vod",
+      "date": "2027-05-05",
+      "date_precision": "day",
+      "title": "Voltron",
+      "original_title": "",
+      "year": 2027,
+      "genres": [],
+      "countries": [],
+      "director": "",
+      "duration": "",
+      "url": "https://www.filmweb.pl/film/Voltron-2027-10066479",
+      "film_id": "10066479",
+      "type": "film",
       "provider": "amazon",
       "provider_name": "Amazon Prime Video",
       "source": "filmweb-vod"
@@ -4389,9 +4276,9 @@
       "original_title": "Not Alone",
       "year": 2027,
       "genres": [
+        "Komedia rom.",
         "Animacja",
-        "Sci-Fi",
-        "Komedia rom."
+        "Sci-Fi"
       ],
       "countries": [
         "USA"
