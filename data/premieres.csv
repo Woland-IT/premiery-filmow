@@ -1,20 +1,4 @@
 date,date_precision,channel,title,original_title,year,type,genres,countries,director,duration,provider_name,url,film_id,source
-2026-12-04,day,kino,Asteriks i Obeliks: Królestwo Nubii,Astérix et le Royaume de Nubie,2026,film,"Animacja, Przygodowy, Komedia, Familijny",Francja,Alexandre Heboyan,1h 26m,,https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410,10053410,filmweb-premiere
-2026-12-04,day,kino,Behemot!,Behemoth!,2026,film,"Muzyczny, Dramat",USA,Tony Gilroy,2h 4m,,https://www.filmweb.pl/film/Behemot-2026-10091549,10091549,filmweb-premiere
-2026-12-04,day,kino,Buddy,,2026,film,"Fantasy, Horror",USA,Casper Kelly,1h 35m,,https://www.filmweb.pl/film/Buddy-2026-10112372,10112372,filmweb-premiere
-2026-12-04,day,kino,Chmurka i Burza,,2026,film,"Animacja, Dla dzieci",Polska,Piotr Różycki,50m,,https://www.filmweb.pl/film/Chmurka+i+Burza-2026-10130202,10130202,filmweb-premiere
-2026-12-04,day,kino,Dzika noc 2,Violent Night 2,2026,film,"Thriller, Czarna komedia, Świąteczny",USA,Tommy Wirkola,1h 50m,,https://www.filmweb.pl/film/Dzika+noc+2-2026-10088876,10088876,filmweb-premiere
-2026-12-04,day,kino,Mój pies Barry,Mein Freund Barry,2026,film,"Familijny, Przygodowy","Niemcy, Szwajcaria",Markus Welter,1h 37m,,https://www.filmweb.pl/film/M%C3%B3j+pies+Barry-2026-10118901,10118901,filmweb-premiere
-2026-12-04,day,kino,Narodzenie Króla. Zero A.D.,Zero A.D.,2026,film,Dramat,USA,Alejandro Monteverde,1h 55m,,https://www.filmweb.pl/film/Narodzenie+Kr%C3%B3la.+Zero+A.D.-2026-10085610,10085610,filmweb-premiere
-2026-12-04,day,kino,Odwilż,El deshielo,2026,film,Thriller,"Hiszpania, Meksyk, USA, Chile",Manuela Martelli,1h 48m,,https://www.filmweb.pl/film/Odwil%C5%BC-2026-10120908,10120908,filmweb-premiere
-2026-12-04,day,kino,Sekrety i kłamstwa,Secrets & Lies,1996,film,"Komedia obycz., Dramat","Francja, Wielka Brytania",Mike Leigh,2h 22m,,https://www.filmweb.pl/film/Sekrety+i+k%C5%82amstwa-1996-701,701,filmweb-premiere
-2026-12-04,day,kino,Tierra viva,,2026,film,Dramat,"Polska, Gwatemala",Blaise Grisson,1h 37m,,https://www.filmweb.pl/film/Tierra+viva-2026-10094244,10094244,filmweb-premiere
-2026-12-04,day,kino,Warsztat Świętego Mikołaja,Julenissens verksted,2026,film,"Animacja, Świąteczny",Norwegia,,1h 15m,,https://www.filmweb.pl/film/Warsztat+%C5%9Awi%C4%99tego+Miko%C5%82aja-2026-10112287,10112287,filmweb-premiere
-2026-12-04,day,kino,Witajcie w Laponii,Laponia,2026,film,"Komedia, Dramat",Hiszpania,David Serrano,1h 29m,,https://www.filmweb.pl/film/Witajcie+w+Laponii-2026-10111691,10111691,filmweb-premiere
-2026-12-05,day,vod,Until Dawn,,2025,film,,,,,Netflix,https://www.filmweb.pl/film/Until+Dawn-2025-10063471,10063471,filmweb-vod
-2026-12-05,day,vod,W dzikim galopie,On Swift Horses,2024,film,,,,,Netflix,https://www.filmweb.pl/film/W+dzikim+galopie-2024-10058856,10058856,filmweb-vod
-2026-12-05,day,vod,Dar,,2026,serial,,,,,Netflix,https://www.filmweb.pl/serial/Dar-2026-10114754,10114754,filmweb-vod
-2026-12-07,day,vod,Mocne uderzenie,Here Comes the Boom,2012,film,,,,,Netflix,https://www.filmweb.pl/film/Mocne+uderzenie-2012-607936,607936,filmweb-vod
 2026-12-08,day,vod,Najlepszy autor przemówień wszech czasów,The Baddest Speechwriter of All,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Najlepszy+autor+przem%C3%B3wie%C5%84+wszech+czas%C3%B3w-2026-10111307,10111307,filmweb-vod
 2026-12-08,day,vod,Zbrodnie po sąsiedzku,Only Murders in the Building,2021,serial,,,,,Disney+,https://www.filmweb.pl/serial/Zbrodnie+po+s%C4%85siedzku-2021-876029,876029,filmweb-vod
 2026-12-09,day,vod,Bunt,,2026,serial,,,,,Netflix,https://www.filmweb.pl/serial/Bunt-2026-10102249,10102249,filmweb-vod
@@ -25,14 +9,15 @@ date,date_precision,channel,title,original_title,year,type,genres,countries,dire
 2026-12-10,day,vod,Matrix Zmartwychwstania,The Matrix Resurrections,2021,film,,,,,Netflix,https://www.filmweb.pl/film/Matrix+Zmartwychwstania-2021-838524,838524,filmweb-vod
 2026-12-10,day,vod,Wieczny mróz,Permafrost,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Wieczny+mr%C3%B3z-2026-10139043,10139043,filmweb-vod
 2026-12-10,day,vod,Morderstwo JonBenét Ramsey,,2026,serial,,,,,Netflix,https://www.filmweb.pl/serial/Morderstwo+JonBen%C3%A9t+Ramsey-2026-10086189,10086189,filmweb-vod
-2026-12-11,day,kino,Budapeszt 1957,Árva,2025,film,"Dramat, Biograficzny","Francja, Niemcy, Węgry, Wielka Brytania",László Nemes,2h 12m,,https://www.filmweb.pl/film/Budapeszt+1957-2025-10075961,10075961,filmweb-premiere
+2026-12-11,day,kino,Budapeszt 1957,Árva,2025,film,"Biograficzny, Dramat","Francja, Niemcy, Węgry, Wielka Brytania",László Nemes,2h 12m,,https://www.filmweb.pl/film/Budapeszt+1957-2025-10075961,10075961,filmweb-premiere
 2026-12-11,day,vod,Fale,In Waves,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Fale-2026-10121169,10121169,filmweb-vod
 2026-12-11,day,kino,Holiday,The Holiday,2006,film,"Komedia rom., Świąteczny",USA,Nancy Meyers,2h 18m,,https://www.filmweb.pl/film/Holiday-2006-261979,261979,filmweb-premiere
 2026-12-11,day,vod,Jean-Michel Basquiat,,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Jean-Michel+Basquiat-2026-10127789,10127789,filmweb-vod
+2026-12-11,day,vod,Mistyczka,,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Mistyczka-2026-10125135,10125135,filmweb-vod
 2026-12-11,day,kino,Modlitwa za umierających,A Prayer for the Dying,2026,film,Western,"Grecja, Norwegia, Szwecja, Wielka Brytania",Dara van Dusen,1h 35m,,https://www.filmweb.pl/film/Modlitwa+za+umieraj%C4%85cych-2026-10113419,10113419,filmweb-premiere
 2026-12-11,day,vod,Przyjaźń,Friendship,2024,film,,,,,Netflix,https://www.filmweb.pl/film/Przyja%C5%BA%C5%84-2024-10064319,10064319,filmweb-vod
 2026-12-11,day,vod,W cudzym imieniu,En nombre de otro,2026,film,,,,,Netflix,https://www.filmweb.pl/film/W+cudzym+imieniu-2026-10115334,10115334,filmweb-vod
-2026-12-11,day,kino,Wiklinowy mąż,Wicker,2026,film,"Fantasy, Komedia rom.","USA, Wielka Brytania",Eleanor Wilson,1h 45m,,https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008,10108008,filmweb-premiere
+2026-12-11,day,kino,Wiklinowy mąż,Wicker,2026,film,"Komedia rom., Fantasy","USA, Wielka Brytania",Eleanor Wilson,1h 45m,,https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008,10108008,filmweb-premiere
 2026-12-11,day,kino,Wilki,Wolves,2025,film,Dramat,Szwajcaria,Jonas Ulrich,1h 50m,,https://www.filmweb.pl/film/Wilki-2025-10083559,10083559,filmweb-premiere
 2026-12-11,day,vod,Zły dzień,Bad Day,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Z%C5%82y+dzie%C5%84-2026-10135645,10135645,filmweb-vod
 2026-12-11,day,vod,Czas splendoru,Cheoncheonhi ganglyeolhage,2026,serial,,,,,Netflix,https://www.filmweb.pl/serial/Czas+splendoru-2026-10091864,10091864,filmweb-vod
@@ -56,11 +41,15 @@ date,date_precision,channel,title,original_title,year,type,genres,countries,dire
 2026-12-17,day,vod,Wszystko wyjdzie na jaw,Sonra Gözler Görür,2026,serial,,,,,Netflix,https://www.filmweb.pl/serial/Wszystko+wyjdzie+na+jaw-2026-10133918,10133918,filmweb-vod
 2026-12-18,day,vod,Diuna,Dune,2021,film,,,,,Netflix,https://www.filmweb.pl/film/Diuna-2021-469476,469476,filmweb-vod
 2026-12-18,day,kino,Drakula,Dracula,2025,film,Komedia,Rumunia,Radu Jude,2h 50m,,https://www.filmweb.pl/film/Drakula-2025-10069663,10069663,filmweb-premiere
+2026-12-18,day,vod,Evangelion 1.01: (Nie) jesteś sam,Evangelion Shin Gekijōban: Jo,2007,film,,,,,Netflix,https://www.filmweb.pl/film/Evangelion+1.01%3A+%28Nie%29+jeste%C5%9B+sam-2007-395342,395342,filmweb-vod
+2026-12-18,day,vod,Evangelion 2.22: (Nie) możesz iść naprzód,Evangelion Shin Gekijōban: Ha,2009,film,,,,,Netflix,https://www.filmweb.pl/film/Evangelion+2.22%3A+%28Nie%29+mo%C5%BCesz+i%C5%9B%C4%87+naprz%C3%B3d-2009-444849,444849,filmweb-vod
+2026-12-18,day,vod,Evangelion 3.33: (Nie) możesz powtórzyć,Evangelion Shin Gekijō-ban Q Quickening,2012,film,,,,,Netflix,https://www.filmweb.pl/film/Evangelion+3.33%3A+%28Nie%29+mo%C5%BCesz+powt%C3%B3rzy%C4%87-2012-492423,492423,filmweb-vod
+2026-12-18,day,vod,Evangelion: 3.0+1.01 Od-nowa,Shin Evangelion Gekijō-ban :||,2021,film,,,,,Netflix,https://www.filmweb.pl/film/Evangelion%3A+3.0%2B1.01+Od-nowa-2021-861204,861204,filmweb-vod
 2026-12-18,day,vod,Fatalnych urodzin!,Felicidades,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Fatalnych+urodzin%21-2026-10140450,10140450,filmweb-vod
 2026-12-18,day,vod,Il ministero dell'amore,,2026,film,,,,,Amazon Prime Video,https://www.filmweb.pl/film/Il+ministero+dell%27amore-2026-10136850,10136850,filmweb-vod
 2026-12-18,day,kino,Król wędrowców,Koning van de Zwervers,2025,film,Familijny,Holandia,Janne Schmidt,1h 31m,,https://www.filmweb.pl/film/Kr%C3%B3l+w%C4%99drowc%C3%B3w-2025-10122776,10122776,filmweb-premiere
 2026-12-18,day,vod,Ray Gunn,,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Ray+Gunn-2026-10008914,10008914,filmweb-vod
-2026-12-18,day,kino,Śmiertelnie proste,Blood Simple,1984,film,"Thriller, Dramat",USA,Joel Coen,1h 39m,,https://www.filmweb.pl/film/%C5%9Amiertelnie+proste-1984-1071,1071,filmweb-premiere
+2026-12-18,day,kino,Śmiertelnie proste,Blood Simple,1984,film,"Dramat, Thriller",USA,Joel Coen,1h 39m,,https://www.filmweb.pl/film/%C5%9Amiertelnie+proste-1984-1071,1071,filmweb-premiere
 2026-12-18,day,vod,Gon,,2026,serial,,,,,CANAL+,https://www.filmweb.pl/serial/Gon-2026-10125618,10125618,filmweb-vod
 2026-12-18,day,vod,Jak w bajce,Living the Dream,2026,serial,,,,,Netflix,https://www.filmweb.pl/serial/Jak+w+bajce-2026-10139573,10139573,filmweb-vod
 2026-12-18,day,vod,Stróżowie prawa: Bass Reeves,Lawmen: Bass Reeves,2023,serial,,,,,Netflix,https://www.filmweb.pl/serial/Str%C3%B3%C5%BCowie+prawa%3A+Bass+Reeves-2023-10001565,10001565,filmweb-vod
@@ -69,30 +58,36 @@ date,date_precision,channel,title,original_title,year,type,genres,countries,dire
 2026-12-21,day,vod,Untold: One Giant Upset,,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Untold%3A+One+Giant+Upset-2026-10140077,10140077,filmweb-vod
 2026-12-22,day,vod,Marsz jaguarów,Marcha das Onças,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Marsz+jaguar%C3%B3w-2026-10140438,10140438,filmweb-vod
 2026-12-23,day,vod,Dalsze perypetie Cliffa Bootha,The Further Mis-Adventures of Cliff Booth,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Dalsze+perypetie+Cliffa+Bootha-2026-10081911,10081911,filmweb-vod
+2026-12-23,day,vod,Zabójczy układ,The Replacement Killers,1998,film,,,,,Netflix,https://www.filmweb.pl/film/Zab%C3%B3jczy+uk%C5%82ad-1998-10802,10802,filmweb-vod
 2026-12-23,day,vod,Zemsta,,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Zemsta-2026-10113280,10113280,filmweb-vod
 2026-12-23,day,vod,Disney Twisted-Wonderland: Animacja,Dizunī Tsuisuteddo Wandārando za Animēshon,2025,serial,,,,,Disney+,https://www.filmweb.pl/serial/Disney+Twisted+Wonderland%3A+Animacja-2025-10088452,10088452,filmweb-vod
 2026-12-24,day,vod,Emily w Paryżu,Emily in Paris,2020,serial,,,,,Netflix,https://www.filmweb.pl/serial/Emily+w+Pary%C5%BCu-2020-832425,832425,filmweb-vod
 2026-12-25,day,vod,Agent do zadań domowych 2,Keuroseu 2,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Agent+do+zada%C5%84+domowych+2-2026-10112964,10112964,filmweb-vod
 2026-12-25,day,kino,Córki góry,Planina,2026,film,Dokumentalny,"Chorwacja, Francja, Słowenia, Serbia, Czarnogóra",Biljana Tutorov,1h 43m,,https://www.filmweb.pl/film/C%C3%B3rki+g%C3%B3ry-2026-10111401,10111401,filmweb-premiere
 2026-12-25,day,kino,Debiut,The Debut,2026,film,"Komedia, Musical",USA,Jesse Eisenberg,1h 45m,,https://www.filmweb.pl/film/Debiut-2026-10127603,10127603,filmweb-premiere
-2026-12-25,day,kino,Jumanji: Wielka ucieczka,Jumanji: Open World,2026,film,"Przygodowy, Fantasy",USA,Jake Kasdan,,,https://www.filmweb.pl/film/Jumanji%3A+Wielka+ucieczka-2026-10092842,10092842,filmweb-premiere
-2026-12-25,day,kino,Nędznicy,Les misérables,2026,film,"Dramat historyczny, Romans","Belgia, Francja",Fred Cavayé,,,https://www.filmweb.pl/film/N%C4%99dznicy-2026-10110458,10110458,filmweb-premiere
+2026-12-25,day,kino,Jumanji: Wielka ucieczka,Jumanji: Open World,2026,film,"Fantasy, Przygodowy",USA,Jake Kasdan,,,https://www.filmweb.pl/film/Jumanji%3A+Wielka+ucieczka-2026-10092842,10092842,filmweb-premiere
+2026-12-25,day,kino,Nędznicy,Les misérables,2026,film,"Romans, Dramat historyczny","Belgia, Francja",Fred Cavayé,,,https://www.filmweb.pl/film/N%C4%99dznicy-2026-10110458,10110458,filmweb-premiere
 2026-12-25,day,kino,"Przepraszam, że żyję",Tegenwoordig heet iedereen Sorry,2026,film,Dramat,"Belgia, Holandia, Niemcy",Frederike Migom,1h 27m,,https://www.filmweb.pl/film/Przepraszam%2C+%C5%BCe+%C5%BCyj%C4%99-2026-10118427,10118427,filmweb-premiere
-2026-12-25,day,kino,Wanda i jej banda,,2026,film,"Dla dzieci, Animacja",Polska,Marcin Kobylecki,47m,,https://www.filmweb.pl/film/Wanda+i+jej+banda-2026-10138169,10138169,filmweb-premiere
+2026-12-25,day,kino,Wanda i jej banda,,2026,film,"Animacja, Dla dzieci",Polska,Marcin Kobylecki,47m,,https://www.filmweb.pl/film/Wanda+i+jej+banda-2026-10138169,10138169,filmweb-premiere
 2026-12-25,day,vod,Harry Potter,,2026,serial,,,,,HBO Max,https://www.filmweb.pl/serial/Harry+Potter-2026-10033772,10033772,filmweb-vod
 2026-12-26,day,vod,Mroki Tulsy,The Lowdown,2025,serial,,,,,Disney+,https://www.filmweb.pl/serial/Mroki+Tulsy-2025-10082067,10082067,filmweb-vod
 2026-12-28,day,vod,One Night in Idaho: The College Murders,,2025,serial,,,,,Amazon Prime Video,https://www.filmweb.pl/serial/One+Night+in+Idaho%3A+The+College+Murders-2025-10085913,10085913,filmweb-vod
+2026-12-30,day,vod,Na fali 2,Surf's Up 2: WaveMania,2017,film,,,,,Netflix,https://www.filmweb.pl/film/Na+fali+2-2017-780890,780890,filmweb-vod
 2026-12-31,day,vod,Sonic 2: Szybki jak błyskawica,Sonic the Hedgehog 2,2022,film,,,,,Netflix,https://www.filmweb.pl/film/Sonic+2%3A+Szybki+jak+b%C5%82yskawica-2022-857170,857170,filmweb-vod
 2027-01-01,day,kino,Club Kid,,2026,film,"Dramat, Komedia",USA,Jordan Firstman,2h 6m,,https://www.filmweb.pl/film/Club+Kid-2026-10120909,10120909,filmweb-premiere
+2027-01-01,day,vod,Gail Daughtry i przepustka na seks z gwiazdą,Gail Daughtry and the Celebrity Sex Pass,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Gail+Daughtry+i+przepustka+na+seks+z+gwiazd%C4%85-2026-10109483,10109483,filmweb-vod
 2027-01-01,day,kino,Kroniki lasu. Wildwood,Wildwood,2026,film,"Animacja, Fantasy",USA,Travis Knight,2h 12m,,https://www.filmweb.pl/film/Kroniki+lasu.+Wildwood-2026-10062007,10062007,filmweb-premiere
 2027-01-01,day,kino,Król królów,The King of Kings,2025,film,"Animacja, Familijny","USA, Korea Południowa",Seong-Ho Jang,1h 40m,,https://www.filmweb.pl/film/Kr%C3%B3l+kr%C3%B3l%C3%B3w-2025-10053669,10053669,filmweb-premiere
+2027-01-01,day,vod,Martwe zło: Ogień,Evil Dead Burn,2026,film,,,,,Netflix,https://www.filmweb.pl/film/Martwe+z%C5%82o%3A+Ogie%C5%84-2026-10096573,10096573,filmweb-vod
 2027-01-01,day,kino,Natura miłości,El ser querido,2026,film,Dramat,Hiszpania,Rodrigo Sorogoyen,2h 15m,,https://www.filmweb.pl/film/Natura+mi%C5%82o%C5%9Bci-2026-10084250,10084250,filmweb-premiere
 2027-01-01,day,kino,Przez ścianę,,2026,film,Melodramat,Polska,Maciej Sobieszczański,2h,,https://www.filmweb.pl/film/Przez+%C5%9Bcian%C4%99-2026-10058563,10058563,filmweb-premiere
 2027-01-01,day,kino,Òpi,,2026,film,"Horror, Psychologiczny",Polska,Marta Giec,1h 35m,,https://www.filmweb.pl/film/%C3%92pi-2026-10093448,10093448,filmweb-premiere
 2027-01-01,day,vod,Bliźniak męża,The Twin,2027,serial,,,,,Netflix,https://www.filmweb.pl/serial/Bli%C5%BAniak+m%C4%99%C5%BCa-2027-10049734,10049734,filmweb-vod
+2027-01-01,day,vod,Shin Samurai-den Yaiba,,2025,serial,,,,,Netflix,https://www.filmweb.pl/serial/Shin+Samurai-den+Yaiba-2025-10088686,10088686,filmweb-vod
 2027-01-01,day,vod,Zwierz,Animal,2025,serial,,,,,Netflix,https://www.filmweb.pl/serial/Zwierz-2025-10050909,10050909,filmweb-vod
 2027-01-01,month,vod,Niebieskooki samuraj,Blue Eye Samurai,2023,serial,,,,,Netflix,https://www.filmweb.pl/serial/Niebieskooki+samuraj-2023-10042027,10042027,filmweb-vod
 2027-01-01,month,vod,Od zera na szczyt,Fujiyama Boy,2027,serial,,,,,Netflix,https://www.filmweb.pl/serial/Od+zera+na+szczyt-2027-10133761,10133761,filmweb-vod
+2027-01-02,day,vod,Karate Kid: Legendy,Karate Kid: Legends,2025,film,,,,,Netflix,https://www.filmweb.pl/film/Karate+Kid%3A+Legendy-2025-595471,595471,filmweb-vod
 2027-01-06,day,vod,Baywatch,,2027,serial,,,,,Amazon Prime Video,https://www.filmweb.pl/serial/Baywatch-2027-867136,867136,filmweb-vod
 2027-01-06,day,vod,Kekkaishi no Ichirinka,,2027,serial,,,,,Netflix,https://www.filmweb.pl/serial/Kekkaishi+no+Ichirinka-2027-10135370,10135370,filmweb-vod
 2027-01-06,day,vod,Złudzenie,Hyeonhok,2027,serial,,,,,Disney+,https://www.filmweb.pl/serial/Z%C5%82udzenie-2027-10021548,10021548,filmweb-vod
@@ -102,7 +97,7 @@ date,date_precision,channel,title,original_title,year,type,genres,countries,dire
 2027-01-08,day,kino,Dziki dziki wschód,,2026,film,"Thriller, Wojenny",Polska,Jan Holoubek,2h,,https://www.filmweb.pl/film/Dziki+dziki+wsch%C3%B3d-2026-10065020,10065020,filmweb-premiere
 2027-01-08,day,vod,Kaleb Off The Farm,,2027,film,,,,,Amazon Prime Video,https://www.filmweb.pl/film/Kaleb+Off+The+Farm-2027-10102557,10102557,filmweb-vod
 2027-01-08,day,kino,Krótka historia o miłości,Breve storia d'amore,2025,film,Dramat,Włochy,Ludovica Rampoldi,1h 38m,,https://www.filmweb.pl/film/Kr%C3%B3tka+historia+o+mi%C5%82o%C5%9Bci-2025-10096692,10096692,filmweb-premiere
-2027-01-08,day,kino,Nasza klasa. Trudne pytania,Domani interrogo,2026,film,"Komedia, Dramat",Włochy,Umberto Riccioni Carteni,1h 37m,,https://www.filmweb.pl/film/Nasza+klasa.+Trudne+pytania-2026-10119460,10119460,filmweb-premiere
+2027-01-08,day,kino,Nasza klasa. Trudne pytania,Domani interrogo,2026,film,"Dramat, Komedia",Włochy,Umberto Riccioni Carteni,1h 37m,,https://www.filmweb.pl/film/Nasza+klasa.+Trudne+pytania-2026-10119460,10119460,filmweb-premiere
 2027-01-08,day,kino,Piesiul,"Mochy, le chien le plus moche du monde",2026,film,"Animacja, Przygodowy",Belgia,Jérémie Degruson,1h 24m,,https://www.filmweb.pl/film/Piesiul-2026-10124738,10124738,filmweb-premiere
 2027-01-08,day,kino,Tabloid,Ink,2026,film,"Dramat, Biograficzny","Francja, USA, Wielka Brytania",Danny Boyle,1h 56m,,https://www.filmweb.pl/film/Tabloid-2026-10100972,10100972,filmweb-premiere
 2027-01-08,day,kino,Werwulf,,2026,film,Horror,"USA, Wielka Brytania",Robert Eggers,2h,,https://www.filmweb.pl/film/Werwulf-2026-10074424,10074424,filmweb-premiere
@@ -116,38 +111,39 @@ date,date_precision,channel,title,original_title,year,type,genres,countries,dire
 2027-01-15,day,kino,Josephine,,2026,film,"Kryminał, Dramat",USA,Beth de Araújo,1h 54m,,https://www.filmweb.pl/film/Josephine-2026-10108035,10108035,filmweb-premiere
 2027-01-15,day,kino,Narzeczony na niby 2,,2026,film,Komedia rom.,Polska,Bartosz Prokopowicz,1h 48m,,https://www.filmweb.pl/film/Narzeczony+na+niby+2-2026-10136627,10136627,filmweb-premiere
 2027-01-15,day,kino,Ojciec,Otec,2025,film,Dramat,"Czechy, Polska, Słowacja",Tereza Nvotová,1h 42m,,https://www.filmweb.pl/film/Ojciec-2025-10090051,10090051,filmweb-premiere
-2027-01-15,day,kino,Psiego razu w Bollywood,Bollywoof,2026,film,"Animacja, Komedia, Familijny",Wielka Brytania,,1h 44m,,https://www.filmweb.pl/film/Psiego+razu+w+Bollywood-2026-10128197,10128197,filmweb-premiere
+2027-01-15,day,kino,Psiego razu w Bollywood,Bollywoof,2026,film,"Animacja, Familijny, Komedia",Wielka Brytania,,1h 44m,,https://www.filmweb.pl/film/Psiego+razu+w+Bollywood-2026-10128197,10128197,filmweb-premiere
 2027-01-15,day,kino,Pszczelarz 2,The Beekeeper 2,2027,film,Akcja,"USA, Wielka Brytania",Timo Tjahjanto,1h 56m,,https://www.filmweb.pl/film/Pszczelarz+2-2027-10095551,10095551,filmweb-premiere
 2027-01-15,day,kino,Pucio i zima,,2027,film,"Animacja, Dla dzieci",Polska,,,,https://www.filmweb.pl/serial/Pucio+i+zima-2027-10140706,10140706,filmweb-premiere
 2027-01-18,day,vod,Sakamoto Days,,2025,serial,,,,,Netflix,https://www.filmweb.pl/serial/Sakamoto+Days-2025-10064089,10064089,filmweb-vod
 2027-01-20,day,vod,Krwawy Topór,Bloodaxe,2027,serial,,,,,Amazon Prime Video,https://www.filmweb.pl/serial/Krwawy+Top%C3%B3r-2027-10075088,10075088,filmweb-vod
 2027-01-20,day,vod,Star Wars: Ahsoka,,2023,serial,,,,,Disney+,https://www.filmweb.pl/serial/Star+Wars%3A+Ahsoka-2023-866836,866836,filmweb-vod
 2027-01-21,day,vod,Ginny & Georgia,,2021,serial,,,,,Netflix,https://www.filmweb.pl/serial/Ginny+%26+Georgia-2021-848384,848384,filmweb-vod
-2027-01-22,day,kino,Adam,,2027,film,"Biograficzny, Dramat, Sportowy",Polska,Tomasz Matuszczak,,,https://www.filmweb.pl/film/Adam-2027-10117433,10117433,filmweb-premiere
+2027-01-22,day,kino,Adam,,2027,film,"Dramat, Biograficzny, Sportowy",Polska,Tomasz Matuszczak,,,https://www.filmweb.pl/film/Adam-2027-10117433,10117433,filmweb-premiere
 2027-01-22,day,kino,Daleko od brzegu,Queen at Sea,2026,film,Dramat,"USA, Wielka Brytania",Lance Hammer,2h 1m,,https://www.filmweb.pl/film/Daleko+od+brzegu-2026-10034624,10034624,filmweb-premiere
-2027-01-22,day,kino,Nagi lunch,Naked Lunch,1991,film,"Thriller, Sci-Fi, Psychologiczny","Japonia, Kanada, Wielka Brytania",David Cronenberg,1h 55m,,https://www.filmweb.pl/film/Nagi+lunch-1991-8011,8011,filmweb-premiere
+2027-01-22,day,kino,Nagi lunch,Naked Lunch,1991,film,"Psychologiczny, Thriller, Sci-Fi","Holandia, Japonia, Kanada, Wielka Brytania",David Cronenberg,1h 55m,,https://www.filmweb.pl/film/Nagi+lunch-1991-8011,8011,filmweb-premiere
 2027-01-22,day,kino,Nepela,,2025,film,"Biograficzny, Dramat","Czechy, Słowacja",Gregor Valentovič,1h 54m,,https://www.filmweb.pl/film/Nepela-2025-10102116,10102116,filmweb-premiere
 2027-01-22,day,vod,Our Fault: London,,2027,film,,,,,Amazon Prime Video,https://www.filmweb.pl/film/Our+Fault%3A+London-2027-10101176,10101176,filmweb-vod
 2027-01-22,day,kino,Pendulum,,2027,film,Horror,USA,Mark Heyman,1h 49m,,https://www.filmweb.pl/film/Pendulum-2027-10076220,10076220,filmweb-premiere
 2027-01-22,day,kino,Widzę budynki upadające niczym błyskawice,I See Buildings Fall Like Lightning,2026,film,Dramat,Wielka Brytania,Clio Barnard,1h 49m,,https://www.filmweb.pl/film/Widz%C4%99+budynki+upadaj%C4%85ce+niczym+b%C5%82yskawice-2026-10121238,10121238,filmweb-premiere
 2027-01-22,day,vod,Sekrety damy dworu,Los secretos de la cortesana,2027,serial,,,,,Netflix,https://www.filmweb.pl/serial/Sekrety+damy+dworu-2027-10113022,10113022,filmweb-vod
-2027-01-29,day,kino,Epoka lodowcowa: Punkt wrzenia,Ice Age: Boiling Point,2027,film,"Animacja, Przygodowy, Komedia",USA,John C. Donkin,1h 43m,,https://www.filmweb.pl/film/Epoka+lodowcowa%3A+Punkt+wrzenia-2027-10065199,10065199,filmweb-premiere
+2027-01-29,day,kino,Epoka lodowcowa: Punkt wrzenia,Ice Age: Boiling Point,2027,film,"Przygodowy, Komedia, Animacja",USA,John C. Donkin,1h 43m,,https://www.filmweb.pl/film/Epoka+lodowcowa%3A+Punkt+wrzenia-2027-10065199,10065199,filmweb-premiere
 2027-01-29,day,kino,Fiord,Fjord,2026,film,Dramat,"Dania, Finlandia, Francja, Norwegia, Szwecja, Rumunia",Cristian Mungiu,2h 26m,,https://www.filmweb.pl/film/Fiord-2026-10100686,10100686,filmweb-premiere
-2027-01-29,day,kino,Ocalenie,The Rescue,2027,film,"Dramat, Western",USA,Potsy Ponciroli,,,https://www.filmweb.pl/film/Ocalenie-2027-10114433,10114433,filmweb-premiere
+2027-01-29,day,kino,Ocalenie,The Rescue,2027,film,"Western, Dramat",USA,Potsy Ponciroli,,,https://www.filmweb.pl/film/Ocalenie-2027-10114433,10114433,filmweb-premiere
 2027-01-29,day,kino,Ostatni Hamlet,Elsinore,2026,film,Dramat,"Francja, USA, Wielka Brytania, Włochy",Simon Stone,1h 44m,,https://www.filmweb.pl/film/Ostatni+Hamlet-2026-10112663,10112663,filmweb-premiere
 2027-01-29,day,kino,Witch on the Holy Night,Mahōtsukai no Yoru,2026,film,"Fantasy, Anime",Japonia,,2h 5m,,https://www.filmweb.pl/film/Mah%C5%8Dtsukai+no+Yoru-2026-10037883,10037883,filmweb-premiere
 2027-02-01,month,vod,All of Us Are Dead,Jigeum uri hakgyoneun,2022,serial,,,,,Netflix,https://www.filmweb.pl/serial/All+of+Us+Are+Dead-2022-852699,852699,filmweb-vod
 2027-02-01,month,vod,The One Piece,,2027,serial,,,,,Netflix,https://www.filmweb.pl/serial/The+One+Piece-2027-10122762,10122762,filmweb-vod
-2027-02-05,day,kino,Algorytm władzy,Artificial,2026,film,"Komedia, Dramat, Biograficzny","USA, Wielka Brytania, Włochy",Luca Guadagnino,2h 20m,,https://www.filmweb.pl/film/Algorytm+w%C5%82adzy-2026-10089195,10089195,filmweb-premiere
+2027-02-05,day,kino,Algorytm władzy,Artificial,2026,film,"Komedia, Biograficzny, Dramat","USA, Wielka Brytania, Włochy",Luca Guadagnino,2h 20m,,https://www.filmweb.pl/film/Algorytm+w%C5%82adzy-2026-10089195,10089195,filmweb-premiere
 2027-02-05,day,kino,Co wyszeptał nam deszcz,,2027,film,Melodramat,Polska,Tymoteusz Kutz,,,https://www.filmweb.pl/film/Co+wyszepta%C5%82+nam+deszcz-2027-10129621,10129621,filmweb-premiere
 2027-02-05,day,kino,Egzamin ’84,,2026,film,Dramat obyczajowy,Polska,Mateusz Olszewski,1h 54m,,https://www.filmweb.pl/film/Egzamin+%E2%80%9984-2026-10061886,10061886,filmweb-premiere
-2027-02-05,day,kino,Minotaur,Minotaure,2026,film,"Thriller, Kryminał, Polityczny","Francja, Niemcy, Szwajcaria, USA, Łotwa",Andriej Zwiagincew,2h 15m,,https://www.filmweb.pl/film/Minotaur-2026-10076774,10076774,filmweb-premiere
+2027-02-05,day,kino,Minotaur,Minotaure,2026,film,"Kryminał, Polityczny, Thriller","Francja, Niemcy, Szwajcaria, USA, Łotwa",Andriej Zwiagincew,2h 15m,,https://www.filmweb.pl/film/Minotaur-2026-10076774,10076774,filmweb-premiere
 2027-02-05,day,kino,Zaginione,,2027,film,Thriller,Polska,Antonio Galdamez Munoz,,,https://www.filmweb.pl/film/Zaginione-2027-10137232,10137232,filmweb-premiere
-2027-02-05,day,kino,Zostań ze mną,Remain,2027,film,"Romans, Dreszczowiec",USA,M. Night Shyamalan,,,https://www.filmweb.pl/film/Zosta%C5%84+ze+mn%C4%85-2027-10074992,10074992,filmweb-premiere
-2027-02-12,day,kino,Narnia: Siostrzeniec czarodzieja,Narnia: The Magician's Nephew,2027,film,"Familijny, Fantasy, Przygodowy","Kanada, USA, Wielka Brytania",Greta Gerwig,,,https://www.filmweb.pl/film/Narnia%3A+Siostrzeniec+czarodzieja-2027-622549,622549,filmweb-premiere
+2027-02-05,day,kino,Zostań ze mną,Remain,2027,film,"Dreszczowiec, Romans",USA,M. Night Shyamalan,,,https://www.filmweb.pl/film/Zosta%C5%84+ze+mn%C4%85-2027-10074992,10074992,filmweb-premiere
+2027-02-12,day,kino,Narnia: Siostrzeniec czarodzieja,Narnia: The Magician's Nephew,2027,film,"Fantasy, Familijny, Przygodowy","Kanada, USA, Wielka Brytania",Greta Gerwig,,,https://www.filmweb.pl/film/Narnia%3A+Siostrzeniec+czarodzieja-2027-622549,622549,filmweb-premiere
 2027-02-12,day,kino,River. Rzeka krwi,River,2026,film,Horror,USA,Joshua Giuliano,1h 32m,,https://www.filmweb.pl/film/River.+Rzeka+krwi-2026-10131680,10131680,filmweb-premiere
-2027-02-12,day,kino,Słowik,The Nightingale,2027,film,"Dramat, Wojenny",USA,Michael Morris,,,https://www.filmweb.pl/film/S%C5%82owik-2027-790551,790551,filmweb-premiere
+2027-02-12,day,kino,Słowik,The Nightingale,2027,film,"Wojenny, Dramat",USA,Michael Morris,,,https://www.filmweb.pl/film/S%C5%82owik-2027-790551,790551,filmweb-premiere
 2027-02-12,day,kino,The Comeback King,,2027,film,Komedia,USA,Judd Apatow,,,https://www.filmweb.pl/film/The+Comeback+King-2027-10120803,10120803,filmweb-premiere
+2027-02-12,day,kino,Wanda,,2027,film,"Dramat, Sportowy, Biograficzny",Polska,Adrian Panek,,,https://www.filmweb.pl/film/Wanda-2027-10118058,10118058,filmweb-premiere
 2027-02-15,day,vod,The Land,,2027,serial,,,,,Disney+,https://www.filmweb.pl/serial/The+Land-2027-10125073,10125073,filmweb-vod
 2027-02-17,day,vod,Nadrabiaj miną,Overcompensating,2025,serial,,,,,Amazon Prime Video,https://www.filmweb.pl/serial/Nadrabiaj+min%C4%85-2025-10049130,10049130,filmweb-vod
 2027-02-19,day,kino,Bunker,,2026,film,Thriller,"Francja, Hiszpania",Florian Zeller,2h 6m,,https://www.filmweb.pl/film/Bunker-2026-10103120,10103120,filmweb-premiere
@@ -156,14 +152,14 @@ date,date_precision,channel,title,original_title,year,type,genres,countries,dire
 2027-02-19,day,kino,"Mystik, the Stolen Cat",Mystik,2026,film,Komedia rom.,Francja,Azedine Kasri,1h 26m,,https://www.filmweb.pl/film/Mystik-2026-10112186,10112186,filmweb-premiere
 2027-02-19,day,kino,Pan życia i śmierci 2,Lords of War,2027,film,Dramat,"Francja, USA",Andrew Niccol,,,https://www.filmweb.pl/film/Pan+%C5%BCycia+i+%C5%9Bmierci+2-2027-10107697,10107697,filmweb-premiere
 2027-02-19,day,vod,Uznany za niewinnego,Presumed Innocent,2024,serial,,,,,Apple TV,https://www.filmweb.pl/serial/Uznany+za+niewinnego-2024-10007870,10007870,filmweb-vod
-2027-02-22,day,kino,Hobby Horse. Odnaleźć siebie,Pferd am Stiel - Ein Hobby-Horsing-Abenteuer,2026,film,"Przygodowy, Familijny","Niemcy, Litwa",Sonja Kröner,1h 21m,,https://www.filmweb.pl/film/Hobby+Horse.+Odnale%C5%BA%C4%87+siebie-2026-10122032,10122032,filmweb-premiere
+2027-02-22,day,kino,Hobby Horse. Odnaleźć siebie,Pferd am Stiel - Ein Hobby-Horsing-Abenteuer,2026,film,"Familijny, Przygodowy","Niemcy, Litwa",Sonja Kröner,1h 21m,,https://www.filmweb.pl/film/Hobby+Horse.+Odnale%C5%BA%C4%87+siebie-2026-10122032,10122032,filmweb-premiere
 2027-02-26,day,kino,Apolonia,,2026,film,"Dramat, Psychologiczny",Polska,Arkadiusz Gołębiewski,1h 38m,,https://www.filmweb.pl/film/Apolonia-2026-10137976,10137976,filmweb-premiere
 2027-02-26,day,kino,Czuły potwór,Gentle Monster,2026,film,Dramat,"Austria, Francja, Niemcy",Marie Kreutzer,1h 54m,,https://www.filmweb.pl/film/Czu%C5%82y+potw%C3%B3r-2026-10120921,10120921,filmweb-premiere
 2027-02-26,day,kino,Flesh and Fuel,Du fioul dans les artères,2026,film,Melodramat,"Francja, Polska",Pierre Le Gall,1h 30m,,https://www.filmweb.pl/film/Du+fioul+dans+les+art%C3%A8res-2026-10121153,10121153,filmweb-premiere
 2027-02-26,day,kino,K-Pop: Debiut,K-Pop: The Debut,2027,film,"Komedia, Muzyczny",USA,Benson Lee,,,https://www.filmweb.pl/film/K+Pop%3A+Debiut-2027-10123571,10123571,filmweb-premiere
 2027-02-26,day,kino,Klarnet,,2025,film,Obyczajowy,Polska,Tola Jasionowska,1h 41m,,https://www.filmweb.pl/film/Klarnet-2025-10089172,10089172,filmweb-premiere
 2027-02-26,day,kino,Kobieta nieznana,Kvinde ukendt,2026,film,Dramat,"Dania, Szwecja, Łotwa",May el-Toukhy,2h 4m,,https://www.filmweb.pl/film/Kobieta+nieznana-2026-10130614,10130614,filmweb-premiere
-2027-02-26,day,kino,Pasja,The Passion of the Christ,2004,film,"Dramat, Biblijny",USA,Mel Gibson,2h 7m,,https://www.filmweb.pl/film/Pasja-2004-38233,38233,filmweb-premiere
+2027-02-26,day,kino,Pasja,The Passion of the Christ,2004,film,"Biblijny, Dramat",USA,Mel Gibson,2h 7m,,https://www.filmweb.pl/film/Pasja-2004-38233,38233,filmweb-premiere
 2027-02-26,day,kino,Żółte listy,Gelbe Briefe,2026,film,Dramat,"Francja, Niemcy, Turcja",Ilker Çatak,2h 8m,,https://www.filmweb.pl/film/%C5%BB%C3%B3%C5%82te+listy-2026-10113241,10113241,filmweb-premiere
 2027-03-05,day,kino,Afera Thomasa Crowna,The Thomas Crown Affair,2027,film,Sensacyjny,USA,,,,https://www.filmweb.pl/film/Afera+Thomasa+Crowna-2027-775450,775450,filmweb-premiere
 2027-03-05,day,kino,Gatto,,2027,film,Animacja,USA,Enrico Casarosa,1h 38m,,https://www.filmweb.pl/film/Gatto-2027-10107726,10107726,filmweb-premiere
@@ -175,16 +171,17 @@ date,date_precision,channel,title,original_title,year,type,genres,countries,dire
 2027-03-17,day,vod,Studio,The Studio,2025,serial,,,,,Apple TV,https://www.filmweb.pl/serial/Studio-2025-10066117,10066117,filmweb-vod
 2027-03-19,day,kino,Exotic,,2026,film,Dramat,Polska,Sonja Orlewicz-Zakrzewska,1h 35m,,https://www.filmweb.pl/film/Exotic-2026-10103683,10103683,filmweb-premiere
 2027-03-24,day,vod,Potężna Dziewiątka,The Mighty Nein,2025,serial,,,,,Amazon Prime Video,https://www.filmweb.pl/serial/Pot%C4%99%C5%BCna+Dziewi%C4%85tka-2025-10030052,10030052,filmweb-vod
+2027-03-31,day,vod,Road House 2,,2027,film,,,,,Amazon Prime Video,https://www.filmweb.pl/film/Road+House+2-2027-10088987,10088987,filmweb-vod
 2027-04-02,day,kino,Nienasycony,Day Drinker,2027,film,Thriller,"Hiszpania, USA, Wielka Brytania",Marc Webb,,,https://www.filmweb.pl/film/Nienasycony-2027-10103313,10103313,filmweb-premiere
-2027-04-02,day,kino,Sonic the Hedgehog 4,,2027,film,"Komedia, Przygodowy","Japonia, USA",,,,https://www.filmweb.pl/film/Sonic+the+Hedgehog+4-2027-10070380,10070380,filmweb-premiere
-2027-04-09,day,kino,Fałszerka,The Christophers,2025,film,"Dramat, Komedia","USA, Wielka Brytania",Steven Soderbergh,1h 40m,,https://www.filmweb.pl/film/Fa%C5%82szerka-2025-10093695,10093695,filmweb-premiere
+2027-04-02,day,kino,Sonic the Hedgehog 4,,2027,film,"Przygodowy, Komedia","Japonia, USA",,,,https://www.filmweb.pl/film/Sonic+the+Hedgehog+4-2027-10070380,10070380,filmweb-premiere
+2027-04-09,day,kino,Fałszerka,The Christophers,2025,film,"Komedia, Dramat","USA, Wielka Brytania",Steven Soderbergh,1h 40m,,https://www.filmweb.pl/film/Fa%C5%82szerka-2025-10093695,10093695,filmweb-premiere
 2027-04-09,day,kino,Ingrid. Wojowniczka Północy,Viqueens,2026,film,"Animacja, Komedia, Przygodowy",Norwegia,,1h 30m,,https://www.filmweb.pl/film/Ingrid.+Wojowniczka+P%C3%B3%C5%82nocy-2026-10137828,10137828,filmweb-premiere
 2027-04-16,day,kino,Nie oglądaj się teraz,Don't Look Now,1973,film,"Horror, Psychologiczny","Wielka Brytania, Włochy",Nicolas Roeg,1h 50m,,https://www.filmweb.pl/film/Nie+ogl%C4%85daj+si%C4%99+teraz-1973-5153,5153,filmweb-premiere
 2027-04-28,day,vod,Off Campus,,2026,serial,,,,,Amazon Prime Video,https://www.filmweb.pl/serial/Off+Campus-2026-10096348,10096348,filmweb-vod
 2027-05-05,day,vod,Voltron,,2027,film,,,,,Amazon Prime Video,https://www.filmweb.pl/film/Voltron-2027-10066479,10066479,filmweb-vod
 2027-05-06,day,kino,Zmartwychwstanie Chrystusa: Część pierwsza,The Resurrection of the Christ: Part One,2027,film,"Dramat, Biblijny",USA,Mel Gibson,,,https://www.filmweb.pl/film/Zmartwychwstanie+Chrystusa%3A+Cz%C4%99%C5%9B%C4%87+pierwsza-2027-855257,855257,filmweb-premiere
 2027-05-14,day,kino,Beach Read,,2027,film,Komedia rom.,USA,Yulin Kuang,,,https://www.filmweb.pl/film/Beach+Read-2027-10123013,10123013,filmweb-premiere
-2027-05-14,day,kino,Szatan z siódmej klasy. Zaginiony skarb Napoleona,,2027,film,"Familijny, Przygodowy",Polska,Kordian Piwowarski,,,https://www.filmweb.pl/film/Szatan+z+si%C3%B3dmej+klasy.+Zaginiony+skarb+Napoleona-2027-10129771,10129771,filmweb-premiere
-2027-05-21,day,kino,Razem we Wszechświecie,Not Alone,2027,film,"Komedia rom., Animacja, Sci-Fi",USA,Eric Guillon,,,https://www.filmweb.pl/film/Razem+we+Wszech%C5%9Bwiecie-2027-10127589,10127589,filmweb-premiere
+2027-05-14,day,kino,Szatan z siódmej klasy. Zaginiony skarb Napoleona,,2027,film,"Przygodowy, Familijny",Polska,Kordian Piwowarski,,,https://www.filmweb.pl/film/Szatan+z+si%C3%B3dmej+klasy.+Zaginiony+skarb+Napoleona-2027-10129771,10129771,filmweb-premiere
+2027-05-21,day,kino,Razem we Wszechświecie,Not Alone,2027,film,"Animacja, Komedia rom., Sci-Fi",USA,Eric Guillon,,,https://www.filmweb.pl/film/Razem+we+Wszech%C5%9Bwiecie-2027-10127589,10127589,filmweb-premiere
 2027-05-28,day,kino,Gwiezdne wojny: Starfighter,Star Wars: Starfighter,2027,film,"Przygodowy, Sci-Fi",USA,Shawn Levy,,,https://www.filmweb.pl/film/Gwiezdne+wojny%3A+Starfighter-2027-10079337,10079337,filmweb-premiere
 2027-05-28,day,kino,Uskrzydleni,Lovebirds,2027,film,Animacja,Francja,Laurent Bru,1h 30m,,https://www.filmweb.pl/film/Uskrzydleni-2027-10133980,10133980,filmweb-premiere
