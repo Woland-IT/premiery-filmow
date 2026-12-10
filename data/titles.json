@@ -332,7 +332,7 @@
     "original_title": "",
     "year": 2026,
     "type": "film",
-    "url": "https://www.filmweb.pl/film/Jean-Michel+Basquiat-2026-10127789",
+    "url": "https://www.filmweb.pl/film/Jean+Michel+Basquiat-2026-10127789",
     "fetched": true
   },
   "5029": {
@@ -1661,6 +1661,85 @@
     "year": 2027,
     "type": "film",
     "url": "https://www.filmweb.pl/film/Road+House+2-2027-10088987",
+    "fetched": true
+  },
+  "10118058": {
+    "title": "Wanda",
+    "original_title": "",
+    "year": 2027,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Wanda-2027-10118058"
+  },
+  "10080210": {
+    "title": "Too Hot to Handle: Włochy",
+    "original_title": "Too Hot to Handle: Italia",
+    "year": 2025,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Too+Hot+to+Handle%3A+W%C5%82ochy-2025-10080210",
+    "fetched": true
+  },
+  "10097773": {
+    "title": "La Comtesse de Monte-Cristo",
+    "original_title": "",
+    "year": 2027,
+    "type": "serial",
+    "url": "https://www.filmweb.pl/serial/La+Comtesse+de+Monte-Cristo-2027-10097773",
+    "fetched": true
+  },
+  "10140901": {
+    "title": "Bliskie spotkania z delfinami",
+    "original_title": "Dolphins: My Close Encounters",
+    "year": 2026,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Bliskie+spotkania+z+delfinami-2026-10140901",
+    "fetched": true
+  },
+  "630079": {
+    "title": "Skrucha",
+    "original_title": "Repentance",
+    "year": 2013,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Skrucha-2013-630079",
+    "fetched": true
+  },
+  "10141036": {
+    "title": "Just Picture It",
+    "original_title": "",
+    "year": 2027,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Just+Picture+It-2027-10141036",
+    "fetched": true
+  },
+  "10140955": {
+    "title": "Nie pytaj o miłość",
+    "original_title": "Don't Ever Wonder",
+    "year": 2027,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Nie+pytaj+o+mi%C5%82o%C5%9B%C4%87-2027-10140955",
+    "fetched": true
+  },
+  "10057638": {
+    "title": "Vought Przebudzenie",
+    "original_title": "Vought Rising",
+    "year": 2027,
+    "type": "serial",
+    "url": "https://www.filmweb.pl/serial/Vought+Przebudzenie-2027-10057638",
+    "fetched": true
+  },
+  "10093446": {
+    "title": "Joseph of Egypt",
+    "original_title": "",
+    "year": 2026,
+    "type": "serial",
+    "url": "https://www.filmweb.pl/serial/Joseph+of+Egypt-2026-10093446",
+    "fetched": true
+  },
+  "10106569": {
+    "title": "Miłosny układ",
+    "original_title": "You Deserve Each Other",
+    "year": 2027,
+    "type": "film",
+    "url": "https://www.filmweb.pl/film/Mi%C5%82osny+uk%C5%82ad-2027-10106569",
     "fetched": true
   }
 }
